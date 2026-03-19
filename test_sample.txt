@@ -1,0 +1,2 @@
+Hello, this is a test file created for TaskWeaver verification.
+This file will be used to test the agent's ability to read and manipulate files.
